@@ -1,0 +1,10 @@
+**
+!Dockerfile
+!server/
+!server/app.mjs
+!server/account-auth.mjs
+!server/cloud-coach.mjs
+!server/cricket-rules.mjs
+!build/
+!build/web/
+!build/web/**
